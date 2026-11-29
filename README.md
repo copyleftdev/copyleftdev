@@ -12,6 +12,14 @@
 </p>
 
 <p align="center">
+  <a href="https://www.youtube.com/watch?v=m7y2YhfWd1Q">
+    <img src="assets/hero-video.jpg" width="720" alt="Watch the video on YouTube: a particle heart with a glowing core"/>
+  </a>
+  <br/>
+  <sub><a href="https://www.youtube.com/watch?v=m7y2YhfWd1Q">▶ watch on YouTube</a></sub>
+</p>
+
+<p align="center">
   <a href="https://copyleftdev.github.io">copyleftdev.github.io</a> ·
   <a href="https://dev.to/copyleftdev">dev.to</a> ·
   <a href="https://www.linkedin.com/in/donscv/">linkedin</a> ·
