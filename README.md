@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=m7y2YhfWd1Q">
-    <img src="assets/hero-video.webp" width="640" alt="A particle heart with a glowing core, pulsing. Click to watch the full video on YouTube"/>
+    <img src="assets/hero-video.webp" width="800" alt="A particle heart with a glowing core, pulsing. Click to watch the full video on YouTube"/>
   </a>
   <br/>
   <sub><a href="https://www.youtube.com/watch?v=m7y2YhfWd1Q">▶ watch on YouTube</a></sub>
