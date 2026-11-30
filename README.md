@@ -74,12 +74,12 @@ Systems engineer on GitHub since 2008, Rust-first with production work in Zig, G
 <!--RECENT:START-->
 | Repository | Description | Lang | Last push |
 |:-----------|:------------|:----:|:----------|
-| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-11-29 |
-| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-11-28 |
-| [kilo-data](https://github.com/copyleftdev/kilo-data) | Open threat-intelligence and IP-reputation ETL for phishing and abuse screening, with BGP and… | $\texttt{Rust}$ | 2026-11-28 |
-| [vulngraph-data](https://github.com/copyleftdev/vulngraph-data) | Deterministic data pipeline for VulnGraph — ingests 11 vulnerability sources, publishes… | $\texttt{Rust}$ | 2026-11-28 |
-| [pulsefold](https://github.com/copyleftdev/pulsefold) | A playable replay debugger: can an AI agent's instruction canary stay exact while its code… | $\texttt{Rust}$ | 2026-11-26 |
-| [canary-article](https://github.com/copyleftdev/canary-article) | A reproducible experiment on instruction canaries in AI coding agents. 30-attempt main study… | $\texttt{Python}$ | 2026-11-26 |
+| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-11-30 |
+| [halfstep](https://github.com/copyleftdev/halfstep) | A portable server rack an AI agent designed in Ringwright, shown as a one-screen site that… | $\texttt{JavaScript}$ | 2026-11-30 |
+| [paint-planet](https://github.com/copyleftdev/paint-planet) | Bright co-op colour game for little kids: paint the planet, wake the creatures. One HTML file… | $\texttt{HTML}$ | 2026-11-30 |
+| [ringwright](https://github.com/copyleftdev/ringwright) | Build editable 3D parts with code and AI tools. Preview changes, check dimensions, and export… | $\texttt{Rust}$ | 2026-11-29 |
+| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-11-29 |
+| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-11-29 |
 <!--RECENT:END-->
 
 <sub>This section and the metrics panel above are regenerated nightly by [a stdlib-only Python script](scripts/generate_profile.py) querying the GitHub API — no third-party stats services, nothing to go stale.</sub>
