@@ -74,12 +74,12 @@ Systems engineer on GitHub since 2008, Rust-first with production work in Zig, G
 <!--RECENT:START-->
 | Repository | Description | Lang | Last push |
 |:-----------|:------------|:----:|:----------|
-| [mesh-conductor-spec](https://github.com/copyleftdev/mesh-conductor-spec) | Spec-only formal spec for mesh-conductor: a generic self-healing control plane (gossip… | $\texttt{Python}$ | 2026-12-04 |
-| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-04 |
-| [pulsefold](https://github.com/copyleftdev/pulsefold) | A playable replay debugger: can an AI agent's instruction canary stay exact while its code… | $\texttt{Rust}$ | 2026-12-03 |
-| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-03 |
-| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-03 |
-| [kilo-data](https://github.com/copyleftdev/kilo-data) | Open threat-intelligence and IP-reputation ETL for phishing and abuse screening, with BGP and… | $\texttt{Rust}$ | 2026-12-03 |
+| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-05 |
+| [slop-reflection](https://github.com/copyleftdev/slop-reflection) | Before AI, we made our slop by hand: editorial source and reusable cover artwork | $\texttt{—}$ | 2026-12-04 |
+| [phobos](https://github.com/copyleftdev/phobos) | Can fear and greed leave a measurable footprint in markets? PHOBOS is a Rust research project… | $\texttt{Python}$ | 2026-12-04 |
+| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-04 |
+| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-04 |
+| [kilo-data](https://github.com/copyleftdev/kilo-data) | Open threat-intelligence and IP-reputation ETL for phishing and abuse screening, with BGP and… | $\texttt{Rust}$ | 2026-12-04 |
 <!--RECENT:END-->
 
 <sub>This section and the metrics panel above are regenerated nightly by [a stdlib-only Python script](scripts/generate_profile.py) querying the GitHub API — no third-party stats services, nothing to go stale.</sub>
