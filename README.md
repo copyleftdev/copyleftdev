@@ -74,12 +74,12 @@ Systems engineer on GitHub since 2008, Rust-first with production work in Zig, G
 <!--RECENT:START-->
 | Repository | Description | Lang | Last push |
 |:-----------|:------------|:----:|:----------|
-| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-07 |
-| [smesh-evidence](https://github.com/copyleftdev/smesh-evidence) | SMESH Evidence: facet-first public-web evidence engine (successor to SMESH Crawler).… | $\texttt{Rust}$ | 2026-12-07 |
-| [canary-article](https://github.com/copyleftdev/canary-article) | A reproducible experiment on instruction canaries in AI coding agents. 30-attempt main study… | $\texttt{Python}$ | 2026-12-06 |
-| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-06 |
-| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-06 |
-| [kilo-data](https://github.com/copyleftdev/kilo-data) | Open threat-intelligence and IP-reputation ETL for phishing and abuse screening, with BGP and… | $\texttt{Rust}$ | 2026-12-06 |
+| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-08 |
+| [kalshi-honest-tools](https://github.com/copyleftdev/kalshi-honest-tools) | Honest, exact Kalshi tools: fee & breakeven calculator, settlement explainer, plain-English… | $\texttt{Python}$ | 2026-12-07 |
+| [poise-rs](https://github.com/copyleftdev/poise-rs) | Composable, rigorously verified load-balancing primitives for Rust | $\texttt{Rust}$ | 2026-12-07 |
+| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-07 |
+| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-07 |
+| [totp-rfc](https://github.com/copyleftdev/totp-rfc) | Security-hardened, allocation-free no_std HOTP/TOTP for Rust with strict RFC 4226/6238… | $\texttt{Rust}$ | 2026-12-07 |
 <!--RECENT:END-->
 
 <sub>This section and the metrics panel above are regenerated nightly by [a stdlib-only Python script](scripts/generate_profile.py) querying the GitHub API — no third-party stats services, nothing to go stale.</sub>
