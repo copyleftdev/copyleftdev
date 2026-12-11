@@ -5,25 +5,25 @@
 </defs>
 <rect x="0.5" y="0.5" width="1199" height="209" rx="6" fill="url(#bg)" stroke="#30363d"/>
 <text x="100" y="42" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="12" letter-spacing="3">LIVE TELEMETRY <tspan fill="#58a6ff">//</tspan> regenerated nightly from the GitHub API</text>
-<text x="100" y="100" fill="#e6edf3" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="34" font-weight="700">12,875</text>
+<text x="100" y="100" fill="#e6edf3" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="34" font-weight="700">12,947</text>
 <text x="100" y="122" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="11" letter-spacing="2">CONTRIBUTIONS · PAST YEAR</text>
-<text x="375" y="100" fill="#e6edf3" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="34" font-weight="700">1,039</text>
+<text x="375" y="100" fill="#e6edf3" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="34" font-weight="700">1,043</text>
 <text x="375" y="122" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="11" letter-spacing="2">ORIGINAL REPOS · INCL PRIVATE</text>
 <text x="650" y="100" fill="#e6edf3" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="34" font-weight="700">18</text>
 <text x="650" y="122" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="11" letter-spacing="2">YEARS ON GITHUB</text>
 <text x="925" y="100" fill="#e6edf3" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="34" font-weight="700">252</text>
 <text x="925" y="122" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="11" letter-spacing="2">FOLLOWERS</text>
-<rect x="100.0" y="148" width="500.0" height="8" fill="#dea584" clip-path="url(#bar)"/>
-<rect x="600.0" y="148" width="250.0" height="8" fill="#3572A5" clip-path="url(#bar)"/>
-<rect x="850.0" y="148" width="97.8" height="8" fill="#e34c26" clip-path="url(#bar)"/>
-<rect x="947.8" y="148" width="43.5" height="8" fill="#f1e05a" clip-path="url(#bar)"/>
-<rect x="991.3" y="148" width="32.6" height="8" fill="#3178c6" clip-path="url(#bar)"/>
-<rect x="1023.9" y="148" width="21.7" height="8" fill="#00ADD8" clip-path="url(#bar)"/>
-<rect x="1045.7" y="148" width="54.3" height="8" fill="#8b949e" clip-path="url(#bar)"/>
+<rect x="100.0" y="148" width="521.7" height="8" fill="#dea584" clip-path="url(#bar)"/>
+<rect x="621.7" y="148" width="239.1" height="8" fill="#3572A5" clip-path="url(#bar)"/>
+<rect x="860.9" y="148" width="97.8" height="8" fill="#e34c26" clip-path="url(#bar)"/>
+<rect x="958.7" y="148" width="43.5" height="8" fill="#f1e05a" clip-path="url(#bar)"/>
+<rect x="1002.2" y="148" width="32.6" height="8" fill="#3178c6" clip-path="url(#bar)"/>
+<rect x="1034.8" y="148" width="21.7" height="8" fill="#00ADD8" clip-path="url(#bar)"/>
+<rect x="1056.5" y="148" width="43.5" height="8" fill="#8b949e" clip-path="url(#bar)"/>
 <circle cx="104" cy="178" r="4" fill="#dea584"/>
-<text x="114" y="182" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="12">Rust 50%</text>
+<text x="114" y="182" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="12">Rust 52%</text>
 <circle cx="202" cy="178" r="4" fill="#3572A5"/>
-<text x="212" y="182" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="12">Python 25%</text>
+<text x="212" y="182" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="12">Python 24%</text>
 <circle cx="315" cy="178" r="4" fill="#e34c26"/>
 <text x="325" y="182" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="12">HTML 10%</text>
 <circle cx="413" cy="178" r="4" fill="#f1e05a"/>
@@ -33,5 +33,5 @@
 <circle cx="681" cy="178" r="4" fill="#00ADD8"/>
 <text x="691" y="182" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="12">Go 2%</text>
 <circle cx="757" cy="178" r="4" fill="#8b949e"/>
-<text x="767" y="182" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="12">Other 5%</text>
+<text x="767" y="182" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="12">Other 4%</text>
 </svg>
