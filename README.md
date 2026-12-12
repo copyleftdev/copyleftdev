@@ -74,12 +74,12 @@ Systems engineer on GitHub since 2008, Rust-first with production work in Zig, G
 <!--RECENT:START-->
 | Repository | Description | Lang | Last push |
 |:-----------|:------------|:----:|:----------|
-| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-11 |
+| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-12 |
+| [veil-sdk](https://github.com/copyleftdev/veil-sdk) | Keep vault secrets out of LLM prompts. VEIL is a Rust SDK that lets browser agents fill… | $\texttt{Rust}$ | 2026-12-11 |
+| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-11 |
+| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-11 |
 | [kaona](https://github.com/copyleftdev/kaona) | Did the fix ship? What changed when a test disappeared? Kaona helps you follow Git history to… | $\texttt{Rust}$ | 2026-12-11 |
-| [veil-sdk-article](https://github.com/copyleftdev/veil-sdk-article) | A DEV article on keeping passwords out of LLM prompts and verifying where browser agents fill… | $\texttt{—}$ | 2026-12-10 |
-| [veil-sdk](https://github.com/copyleftdev/veil-sdk) | Keep vault secrets out of LLM prompts. VEIL is a Rust SDK that lets browser agents fill… | $\texttt{Rust}$ | 2026-12-10 |
-| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-10 |
-| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-10 |
+| [vulngraph-data](https://github.com/copyleftdev/vulngraph-data) | Deterministic data pipeline for VulnGraph — ingests 11 vulnerability sources, publishes… | $\texttt{Rust}$ | 2026-12-11 |
 <!--RECENT:END-->
 
 <sub>This section and the metrics panel above are regenerated nightly by [a stdlib-only Python script](scripts/generate_profile.py) querying the GitHub API — no third-party stats services, nothing to go stale.</sub>
