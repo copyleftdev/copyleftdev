@@ -74,12 +74,12 @@ Systems engineer on GitHub since 2008, Rust-first with production work in Zig, G
 <!--RECENT:START-->
 | Repository | Description | Lang | Last push |
 |:-----------|:------------|:----:|:----------|
-| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-14 |
-| [dado](https://github.com/copyleftdev/dado) | Open-hardware modular enclosure for Raspberry Pi 5 clusters. One computer in one cell; slide a… | $\texttt{Python}$ | 2026-12-14 |
+| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-15 |
 | [veil-sdk](https://github.com/copyleftdev/veil-sdk) | Keep vault secrets out of LLM prompts. VEIL is a Rust SDK that lets browser agents fill… | $\texttt{Rust}$ | 2026-12-14 |
-| [ringwright](https://github.com/copyleftdev/ringwright) | Build editable 3D parts with code and AI tools. Preview changes, check dimensions, and export… | $\texttt{Rust}$ | 2026-12-14 |
 | [leet-a2a](https://github.com/copyleftdev/leet-a2a) | ProjectDiscovery tool orchestration in Rust. Trace Subfinder and httpx observations through… | $\texttt{HTML}$ | 2026-12-14 |
-| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-13 |
+| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-14 |
+| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-14 |
+| [vulngraph-data](https://github.com/copyleftdev/vulngraph-data) | Deterministic data pipeline for VulnGraph — ingests 11 vulnerability sources, publishes… | $\texttt{Rust}$ | 2026-12-14 |
 <!--RECENT:END-->
 
 <sub>This section and the metrics panel above are regenerated nightly by [a stdlib-only Python script](scripts/generate_profile.py) querying the GitHub API — no third-party stats services, nothing to go stale.</sub>
