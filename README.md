@@ -74,12 +74,12 @@ Systems engineer on GitHub since 2008, Rust-first with production work in Zig, G
 <!--RECENT:START-->
 | Repository | Description | Lang | Last push |
 |:-----------|:------------|:----:|:----------|
-| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-18 |
+| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-19 |
+| [kaona](https://github.com/copyleftdev/kaona) | Git history investigation CLI and MCP server. Trace a fix to a release and inspect the… | $\texttt{Rust}$ | 2026-12-19 |
+| [gavel](https://github.com/copyleftdev/gavel) | Pipes that judge: jif, a grep-like Unix filter that asks Jev a typed question about each record | $\texttt{Rust}$ | 2026-12-19 |
+| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-18 |
 | [veil-sdk](https://github.com/copyleftdev/veil-sdk) | Keep vault secrets out of LLM prompts. VEIL is a Rust SDK that lets browser agents fill… | $\texttt{Rust}$ | 2026-12-18 |
-| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-17 |
-| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-17 |
-| [kilo-data](https://github.com/copyleftdev/kilo-data) | Open threat-intelligence and IP-reputation ETL for phishing and abuse screening, with BGP and… | $\texttt{Rust}$ | 2026-12-17 |
-| [vulngraph-data](https://github.com/copyleftdev/vulngraph-data) | Deterministic data pipeline for VulnGraph — ingests 11 vulnerability sources, publishes… | $\texttt{Rust}$ | 2026-12-17 |
+| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-18 |
 <!--RECENT:END-->
 
 <sub>This section and the metrics panel above are regenerated nightly by [a stdlib-only Python script](scripts/generate_profile.py) querying the GitHub API — no third-party stats services, nothing to go stale.</sub>
