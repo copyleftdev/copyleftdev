@@ -74,12 +74,12 @@ Systems engineer on GitHub since 2008, Rust-first with production work in Zig, G
 <!--RECENT:START-->
 | Repository | Description | Lang | Last push |
 |:-----------|:------------|:----:|:----------|
-| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-20 |
-| [veil-sdk](https://github.com/copyleftdev/veil-sdk) | Keep vault secrets out of LLM prompts. VEIL is a Rust SDK that lets browser agents fill… | $\texttt{Rust}$ | 2026-12-20 |
-| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-19 |
-| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-19 |
-| [gavel](https://github.com/copyleftdev/gavel) | Pipes that judge: jif, a grep-like Unix filter that asks Jev a typed question about each record | $\texttt{Rust}$ | 2026-12-19 |
-| [kilo-data](https://github.com/copyleftdev/kilo-data) | Open threat-intelligence and IP-reputation ETL for phishing and abuse screening, with BGP and… | $\texttt{Rust}$ | 2026-12-19 |
+| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-21 |
+| [hunch-registry](https://github.com/copyleftdev/hunch-registry) | Discover tagged Hunch playbooks on GitHub and search a local metadata index. | $\texttt{Python}$ | 2026-12-21 |
+| [hunch-finding-dedupe](https://github.com/copyleftdev/hunch-finding-dedupe) | Duplicate findings review for documented security reports | $\texttt{—}$ | 2026-12-21 |
+| [hunch-supply-governance](https://github.com/copyleftdev/hunch-supply-governance) | Software supply chain governance for documented security reports | $\texttt{—}$ | 2026-12-21 |
+| [hunch-llm-triage](https://github.com/copyleftdev/hunch-llm-triage) | LLM security triage for documented security reports | $\texttt{—}$ | 2026-12-21 |
+| [hunch-api-triage](https://github.com/copyleftdev/hunch-api-triage) | API security triage for documented security reports | $\texttt{—}$ | 2026-12-21 |
 <!--RECENT:END-->
 
 <sub>This section and the metrics panel above are regenerated nightly by [a stdlib-only Python script](scripts/generate_profile.py) querying the GitHub API — no third-party stats services, nothing to go stale.</sub>
