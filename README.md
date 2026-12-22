@@ -74,12 +74,12 @@ Systems engineer on GitHub since 2008, Rust-first with production work in Zig, G
 <!--RECENT:START-->
 | Repository | Description | Lang | Last push |
 |:-----------|:------------|:----:|:----------|
-| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-21 |
-| [hunch-registry](https://github.com/copyleftdev/hunch-registry) | Discover tagged Hunch playbooks on GitHub and search a local metadata index. | $\texttt{Python}$ | 2026-12-21 |
-| [hunch-finding-dedupe](https://github.com/copyleftdev/hunch-finding-dedupe) | Duplicate findings review for documented security reports | $\texttt{—}$ | 2026-12-21 |
-| [hunch-supply-governance](https://github.com/copyleftdev/hunch-supply-governance) | Software supply chain governance for documented security reports | $\texttt{—}$ | 2026-12-21 |
-| [hunch-llm-triage](https://github.com/copyleftdev/hunch-llm-triage) | LLM security triage for documented security reports | $\texttt{—}$ | 2026-12-21 |
-| [hunch-api-triage](https://github.com/copyleftdev/hunch-api-triage) | API security triage for documented security reports | $\texttt{—}$ | 2026-12-21 |
+| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-22 |
+| [seuil-rs](https://github.com/copyleftdev/seuil-rs) | A complete, safe JSONata implementation in Rust — JSON query, transform, and expression… | $\texttt{Rust}$ | 2026-12-22 |
+| [leet-a2a](https://github.com/copyleftdev/leet-a2a) | ProjectDiscovery tool orchestration in Rust. Trace Subfinder and httpx observations through… | $\texttt{HTML}$ | 2026-12-21 |
+| [hunch-rs](https://github.com/copyleftdev/hunch-rs) | Native Rust CLI and library for Hunch decision playbooks. Replay recorded judgments and… | $\texttt{Rust}$ | 2026-12-21 |
+| [veil-sdk](https://github.com/copyleftdev/veil-sdk) | Keep vault secrets out of LLM prompts. VEIL is a Rust SDK that lets browser agents fill… | $\texttt{Rust}$ | 2026-12-21 |
+| [hunch-cli](https://github.com/copyleftdev/hunch-cli) | Build, install and replay Hunch playbooks from author-owned GitHub repositories. | $\texttt{Python}$ | 2026-12-21 |
 <!--RECENT:END-->
 
 <sub>This section and the metrics panel above are regenerated nightly by [a stdlib-only Python script](scripts/generate_profile.py) querying the GitHub API — no third-party stats services, nothing to go stale.</sub>
