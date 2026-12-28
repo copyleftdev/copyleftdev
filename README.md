@@ -74,12 +74,12 @@ Systems engineer on GitHub since 2008, Rust-first with production work in Zig, G
 <!--RECENT:START-->
 | Repository | Description | Lang | Last push |
 |:-----------|:------------|:----:|:----------|
-| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-27 |
-| [omarchy-neon-rain-theme](https://github.com/copyleftdev/omarchy-neon-rain-theme) | A dark cyberpunk Omarchy theme: hot pink and electric cyan, with rain falling over a neon city | $\texttt{—}$ | 2026-12-27 |
-| [omarchy-the-tide-of-stars-theme](https://github.com/copyleftdev/omarchy-the-tide-of-stars-theme) | A dark Omarchy theme: starlight blue and moon gold on deep indigo, with an animated galaxy… | $\texttt{—}$ | 2026-12-27 |
-| [omarchy-last-light-theme](https://github.com/copyleftdev/omarchy-last-light-theme) | A dark Omarchy theme: lantern amber and aurora teal, with an animated treehouse wallpaper | $\texttt{—}$ | 2026-12-27 |
-| [rattle-libraries](https://github.com/copyleftdev/rattle-libraries) | Verified Rattle libraries for deferred cleanup and typed error handling. Includes AnTT… | $\texttt{Python}$ | 2026-12-27 |
-| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-26 |
+| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-28 |
+| [vulngraph-data](https://github.com/copyleftdev/vulngraph-data) | Deterministic data pipeline for VulnGraph — ingests 11 vulnerability sources, publishes… | $\texttt{Rust}$ | 2026-12-28 |
+| [vulngraph-cli](https://github.com/copyleftdev/vulngraph-cli) | Focused, offline-first vulnerability intelligence CLI — CVE & package-version checks with… | $\texttt{Rust}$ | 2026-12-28 |
+| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-27 |
+| [veil-sdk](https://github.com/copyleftdev/veil-sdk) | Keep vault secrets out of LLM prompts. VEIL is a Rust SDK that lets browser agents fill… | $\texttt{Rust}$ | 2026-12-27 |
+| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-27 |
 <!--RECENT:END-->
 
 <sub>This section and the metrics panel above are regenerated nightly by [a stdlib-only Python script](scripts/generate_profile.py) querying the GitHub API — no third-party stats services, nothing to go stale.</sub>
