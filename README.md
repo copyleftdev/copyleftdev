@@ -74,12 +74,12 @@ Systems engineer on GitHub since 2008, Rust-first with production work in Zig, G
 <!--RECENT:START-->
 | Repository | Description | Lang | Last push |
 |:-----------|:------------|:----:|:----------|
-| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-28 |
+| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-29 |
+| [blow-its-mind](https://github.com/copyleftdev/blow-its-mind) | Before You Let Your Agent Cook, Blow Its Mind — TLA+ model checking, a double-refund… | $\texttt{JavaScript}$ | 2026-12-29 |
+| [s33dl3](https://github.com/copyleftdev/s33dl3) | Seed + needle: one seed grows one website with one goal hidden in it, to test engines that… | $\texttt{Rust}$ | 2026-12-28 |
+| [sigma-mono](https://github.com/copyleftdev/sigma-mono) | A monospaced coding font with a verifiable signature in its curves. Ten styles, 25 programming… | $\texttt{Python}$ | 2026-12-28 |
 | [vulngraph-data](https://github.com/copyleftdev/vulngraph-data) | Deterministic data pipeline for VulnGraph — ingests 11 vulnerability sources, publishes… | $\texttt{Rust}$ | 2026-12-28 |
-| [vulngraph-cli](https://github.com/copyleftdev/vulngraph-cli) | Focused, offline-first vulnerability intelligence CLI — CVE & package-version checks with… | $\texttt{Rust}$ | 2026-12-28 |
-| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-27 |
-| [veil-sdk](https://github.com/copyleftdev/veil-sdk) | Keep vault secrets out of LLM prompts. VEIL is a Rust SDK that lets browser agents fill… | $\texttt{Rust}$ | 2026-12-27 |
-| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-27 |
+| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-28 |
 <!--RECENT:END-->
 
 <sub>This section and the metrics panel above are regenerated nightly by [a stdlib-only Python script](scripts/generate_profile.py) querying the GitHub API — no third-party stats services, nothing to go stale.</sub>
