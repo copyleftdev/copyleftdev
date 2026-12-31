@@ -74,12 +74,12 @@ Systems engineer on GitHub since 2008, Rust-first with production work in Zig, G
 <!--RECENT:START-->
 | Repository | Description | Lang | Last push |
 |:-----------|:------------|:----:|:----------|
-| [vajra](https://github.com/copyleftdev/vajra) | Break noise. Preserve truth. A deterministic semantic reduction engine for structured data —… | $\texttt{Rust}$ | 2026-12-30 |
-| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-30 |
+| [leet-index](https://github.com/copyleftdev/leet-index) | Activity-aware rankings for US-based GitHub developers, with transparent scoring and… | $\texttt{JavaScript}$ | 2026-12-31 |
 | [emberfield-studio](https://github.com/copyleftdev/emberfield-studio) | Emberfield: an open-source desktop GUI for Google Cloud Firestore. Collection explorer, typed… | $\texttt{Rust}$ | 2026-12-30 |
-| [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) | Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via… | $\texttt{HTML}$ | 2026-12-29 |
-| [copyleftdev.github.io](https://github.com/copyleftdev/copyleftdev.github.io) | Canonical, self-regenerating identity page for copyleftdev — schema.org Person, llms.txt, and… | $\texttt{HTML}$ | 2026-12-29 |
-| [kilo-data](https://github.com/copyleftdev/kilo-data) | Open threat-intelligence and IP-reputation ETL for phishing and abuse screening, with BGP and… | $\texttt{Rust}$ | 2026-12-29 |
+| [albumin](https://github.com/copyleftdev/albumin) | A thin package registry for the Blood language that lives in a GitHub repository | $\texttt{JavaScript}$ | 2026-12-30 |
+| [blood-a2a-http](https://github.com/copyleftdev/blood-a2a-http) | Run and call Agent2Agent (A2A) agents over HTTP, in Blood. | $\texttt{Python}$ | 2026-12-30 |
+| [blood-a2a](https://github.com/copyleftdev/blood-a2a) | The Agent2Agent (A2A) protocol 1.0 for Blood. No I/O, no permissions. | $\texttt{—}$ | 2026-12-30 |
+| [hoa-rs](https://github.com/copyleftdev/hoa-rs) | Unofficial Rust crates for TypeSafe's Jev (System One API) and the A2A 1.0 agent protocol… | $\texttt{Rust}$ | 2026-12-30 |
 <!--RECENT:END-->
 
 <sub>This section and the metrics panel above are regenerated nightly by [a stdlib-only Python script](scripts/generate_profile.py) querying the GitHub API — no third-party stats services, nothing to go stale.</sub>
